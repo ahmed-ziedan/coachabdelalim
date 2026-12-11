@@ -62,4 +62,3 @@ Arabic is served at `/` and English at `/en/`. The static website uses WhatsApp 
 - The canonical site URL is configured centrally and currently points to `https://abdelalim.pages.dev`.
 - Cloudflare Pages serves the statically exported site; the production build output directory is `out/`.
 
-For project scope and launch details, see [PROJECT_BRIEF.md](PROJECT_BRIEF.md), [PROJECT_READINESS.md](PROJECT_READINESS.md), and [TECHNICAL_IMPLEMENTATION_PLAN.md](TECHNICAL_IMPLEMENTATION_PLAN.md).
